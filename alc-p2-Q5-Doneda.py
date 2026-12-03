@@ -1,6 +1,3 @@
-# -*- coding: utf-8 -*-
-"""Questão 5 - Reflexão ortogonal em um plano de R^n via SVD."""
-
 import numpy as np
 
 
